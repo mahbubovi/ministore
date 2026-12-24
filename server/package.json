@@ -1,0 +1,3 @@
+{"name":"ministore-server","private":true,"type":"module",
+"scripts":{"dev":"node --env-file=.env dev.js"},
+"dependencies":{"cors":"^2.8.5","express":"^5.1.0","mongoose":"^8.8.0"}}
